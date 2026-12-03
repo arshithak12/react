@@ -3,7 +3,7 @@ function FeatureCard({ image,head,para }){
             <div className="card">
                 <img src={image} alt={head} />
                 <h3>{head}</h3>
-                <p>{para}.</p>
+                <p>{para}</p>
             </div>
         );
 

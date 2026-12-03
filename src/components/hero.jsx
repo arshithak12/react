@@ -1,16 +1,21 @@
-function Hero(){
-      return(
+function Hero({ title, description, buttonText, image }) {
+    return (
         <section className="hero">
-            <div className="content">
-                <h1>Welcome to myWebsite</h1>
-                <p>We create modern,responsive and user-friendly websites.
-                    Build your online presence with our professional services.</p>
-                <button>Get Started</button>
+
+            <div className="hero-content">
+                <h1>{title}</h1>
+
+                <p>{description}</p>
+
+                <button>{buttonText}</button>
             </div>
+
             <div className="hero-image">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXJLZXR_wcVnAuAJ7T3L-cBdv1HW_5qsHHaYh_M-DdCYNIBfRnetuipYmt&s=10" alt="" />
+                <img src={image} alt="Hero" />
             </div>
+
         </section>
-        );
-    }
-    export default Hero
+    )
+}
+
+export default Hero

@@ -3,18 +3,18 @@ import { Link } from "react-router-dom";
 function Navbar() {
     return (
         <nav>
-            <h2>Feane</h2>
+            <h2>MyWebsite</h2>
 
             <ul>
                 <li><Link to="/">Home</Link></li>
                 <li><Link to="/about">About</Link></li>
                 <li><Link to="/service">Service</Link></li>
                 <li><Link to="/contact">Contact</Link></li>
-                <li><Link to="/login">Login</Link></li>
-                <li><Link to="/register">Register</Link></li>
+               
             </ul>
+            <button className="Logout-btn"><Link to="/Login">Logout</Link></button>
         </nav>
     );
 }
 
-export default Navbar;
+export default Navbar

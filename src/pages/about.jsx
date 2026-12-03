@@ -1,16 +1,23 @@
-import './App.css'
+import '../App.css'
 
-import Text from './components/text.jsx'
-import Image from './components/image.jsx'
-import Team from './components/team.jsx'
+import Navbar from '../components/navbar.jsx'
+import Hero from '../components/hero.jsx'
+import Footer from '../components/footer.jsx'
 
-     function App(){
+     function About(){
         return(
         <div>
-            <Text/>
-            <Image/>
-            <Team/>
+            <Navbar />
+
+            <Hero
+            title="About Us"
+            description="MyWebsite is a modern web development company focused on building responsive,fast and user-friendly websites.We help businesses 
+            grow their online presence with proffessional design and development solutions."
+            buttonText="Know More"
+            image=""
+            />
+            <Footer />
         </div>
         );
      }
-     export default App
+     export default About
